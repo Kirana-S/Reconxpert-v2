@@ -1,0 +1,10 @@
+
+fastapi
+uvicorn[standard]
+sqlmodel
+pandas
+openpyxl
+python-multipart
+rapidfuzz
+aiofiles
+xlsxwriter
